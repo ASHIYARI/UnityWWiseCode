@@ -25,7 +25,6 @@ public class FMCReverbZone : MonoBehaviour
 
     private void Start()
     {
-       // auxName = myDropDown.ToString();
         uint busID = AkSoundEngine.GetIDFromString(reverbType.ToString()); //Bus ID of Reverb
         auxSendValues.Add(busID, sendVolume); //Adds the reverb bus to auxSendValues, with a sendVolume writeable in the inspector
 
@@ -91,5 +90,6 @@ public class FMCReverbZone : MonoBehaviour
     };
 
 }
+
 
 
