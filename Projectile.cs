@@ -5,10 +5,6 @@ public class Projectile : MonoBehaviour
 
     public Vector3 targetPos;
 
-    private AkAuxSendArray auxSendValues = new AkAuxSendArray();
-
-    public string auxName;
-
     private void Start()
     {
         //Register game object in WWise
@@ -23,9 +19,9 @@ public class Projectile : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-
         AkSoundEngine.StopAll(gameObject); //Stops projectile sound
         AkSoundEngine.PostEvent("Play_Fire", gameObject); //Play impact sound
         Destroy(gameObject);
     }
+
 }
